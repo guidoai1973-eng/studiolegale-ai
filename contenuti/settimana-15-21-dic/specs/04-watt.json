@@ -1,0 +1,7 @@
+{"total": 26.0, "footer": "La mia esperienza, non un consiglio medico o un programma di allenamento.", "scenes": [
+ ["hook",0.0,3.0,null,null,"Non guardo più il passo.","Guardo i watt."],
+ ["problema",3.0,4.5,"Il problema",null,"Il passo cambia con vento, salita, tapis roulant.","Lo sforzo no."],
+ ["potenza",7.5,4.5,"La potenza",null,"Misura quanto spingi.","Qualunque cosa succeda fuori."],
+ ["numero",12.0,5.0,"Il mio ritmo maratona","335","watt","Circa 4:20 al km."],
+ ["salita",17.0,4.0,"In salita o in pianura",null,"Lo sforzo resta lo stesso.","Il passo si adatta da solo."],
+ ["chiusura",21.0,5.0,null,null,"Tu come ti alleni?","Passo, cuore o watt? Scrivimelo."]]}

@@ -1,0 +1,7 @@
+{"total": 26.0, "footer": "La mia esperienza, non un consiglio medico o un programma di allenamento.", "scenes": [
+ ["hook",0.0,3.0,null,null,"In un lungo di 2 ore mangio 4 volte.","Ecco quando."],
+ ["prima",3.0,4.0,"Prima del via","1","gel","Prima di partire."],
+ ["durante",7.0,5.0,"Durante, ai km","5·10·15","un gel","Quello del km 10 con caffeina."],
+ ["acqua",12.0,4.5,"Acqua","150–200","ml ogni 5 km","Pochi sorsi, spesso."],
+ ["perche",16.5,4.5,"Perché",null,"Il lungo allena anche lo stomaco.","Non solo le gambe."],
+ ["chiusura",21.0,5.0,null,null,"In gara niente di nuovo.","Tutto si prova prima, in allenamento."]]}

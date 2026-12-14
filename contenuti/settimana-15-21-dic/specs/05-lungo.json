@@ -1,0 +1,60 @@
+{
+ "total": 27.0,
+ "footer": "La mia esperienza, non un consiglio medico o un programma di allenamento.",
+ "scenes": [
+  [
+   "hook",
+   0.0,
+   3.0,
+   null,
+   null,
+   "32 km. Di cui 20 a ritmo gara.",
+   "Il lungo che ho fatto verso Valencia."
+  ],
+  [
+   "inizio",
+   3.0,
+   4.5,
+   "Riscaldamento",
+   "6",
+   "km facili",
+   "Circa 5:00 al km."
+  ],
+  [
+   "blocchi",
+   7.5,
+   5.0,
+   "Il cuore del lavoro",
+   "4×5",
+   "km a ritmo maratona",
+   "Con 1 km facile tra un blocco e l'altro."
+  ],
+  [
+   "fine",
+   12.5,
+   4.0,
+   "Defaticamento",
+   "3",
+   "km facili",
+   "Per chiudere."
+  ],
+  [
+   "totale",
+   16.5,
+   5.0,
+   "In tutto",
+   "2h25′",
+   "di corsa",
+   "Il giorno dopo capisci se sei pronto."
+  ],
+  [
+   "chiusura",
+   21.5,
+   5.5,
+   null,
+   null,
+   "Salvalo.",
+   "Per il tuo prossimo blocco maratona."
+  ]
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "total": 27.0,
+ "footer": "La mia esperienza, non un consiglio medico o un programma di allenamento.",
+ "scenes": [
+  [
+   "hook",
+   0.0,
+   3.0,
+   null,
+   null,
+   "100 km a settimana.",
+   "E un lavoro a tempo pieno."
+  ],
+  [
+   "segreto",
+   3.0,
+   4.5,
+   "Il segreto",
+   "2",
+   "uscite al giorno",
+   "Non corro più forte: corro due volte."
+  ],
+  [
+   "mattina",
+   7.5,
+   4.5,
+   "Mattina",
+   null,
+   "La seduta che conta.",
+   "Soglia, ritmo gara o lungo."
+  ],
+  [
+   "sera",
+   12.0,
+   4.5,
+   "Sera",
+   "20′",
+   "facilissimi",
+   "Chilometri in più, fatica vera no."
+  ],
+  [
+   "regola",
+   16.5,
+   5.0,
+   "La regola",
+   "80%",
+   "del tempo è lento",
+   "Davvero lento."
+  ],
+  [
+   "chiusura",
+   21.5,
+   5.5,
+   null,
+   null,
+   "Salvalo.",
+   "Se pensi di non avere tempo per correre."
+  ]
+ ]
+}

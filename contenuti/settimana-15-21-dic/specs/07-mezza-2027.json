@@ -1,0 +1,6 @@
+{"total": 24.0, "footer": "La mia esperienza, non un consiglio medico o un programma di allenamento.", "scenes": [
+ ["hook",0.0,3.0,null,null,"Mi aiuti a scegliere la mia prossima mezza?","Il 2027 riparte da qui."],
+ ["cerco",3.0,5.0,"Cerco",null,"Un percorso veloce, in Italia.","Nella prima metà del 2027."],
+ ["tu",8.0,5.0,"Tu",null,"Scrivimi nei commenti la tua mezza preferita.","Con il perché."],
+ ["voto",13.0,5.0,"Poi",null,"La più votata entra nel mio calendario.","E la racconto qui."],
+ ["chiusura",18.0,6.0,null,null,"Ti leggo tutto.","Nei commenti, qui sotto."]]}

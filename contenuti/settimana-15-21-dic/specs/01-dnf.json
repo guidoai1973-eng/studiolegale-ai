@@ -1,0 +1,9 @@
+{"total": 27.0, "footer": "La mia esperienza, non un consiglio medico o un programma di allenamento.",
+ "scenes": [
+  ["hook", 0.0, 3.0, null, null, "Mi sono ritirato al km 24.", "Maratona di Valencia, 6 dicembre."],
+  ["mesi", 3.0, 4.5, "Mesi di preparazione", "100", "km a settimana", "Obiettivo: sotto le 3 ore."],
+  ["km24", 7.5, 4.5, "Poi, al km", "24", "il corpo ha detto basta.", "Probabilmente un virus."],
+  ["scelta", 12.0, 5.0, "La scelta", null, "Mi sono fermato.", "Una maratona si recupera. La salute no."],
+  ["lezione", 17.0, 5.0, "La lezione", null, "Il lavoro fatto non sparisce con un DNF.", "Resta nelle gambe."],
+  ["chiusura", 22.0, 5.0, null, null, "Valencia, ci rivediamo.", "Segui il viaggio verso la prossima maratona."]
+ ]}
